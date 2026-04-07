@@ -37,8 +37,9 @@ The skill will:
 ## What gets detected
 
 - **Vector databases**: Pinecone, Qdrant, Weaviate, Chroma, Milvus, pgvector, FAISS
+- **OCR / Document processing**: Tesseract, AWS Textract, Google Document AI, LlamaParse, Unstructured, PyPDF, pdfplumber, pdf-parse, mammoth
 - **RAG frameworks**: LangChain, LlamaIndex, custom pipelines
-- **Embedding services**: OpenAI Embeddings, Cohere Embed, Voyage AI
+- **Embedding services**: OpenAI Embeddings, Cohere Embed, Voyage AI, Google Vertex AI Embeddings, Gemini Embeddings, sentence-transformers
 - **Agent frameworks**: Mastra, CrewAI, AutoGen, Vercel AI SDK
 - **Memory systems**: Mem0, Zep, custom context management
 - **Self-hosted infra**: Docker Compose vector DBs, Terraform resources
