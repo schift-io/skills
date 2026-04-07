@@ -7,6 +7,7 @@ Claude Code skills that help you build, migrate, and manage AI agents with Schif
 | Skill | Description |
 |-------|-------------|
 | [`migrate-to-schift`](./migrate-to-schift/) | Scan your codebase for components migrateable to Schift. Shows AS IS \| TO BE code comparison, cost savings (TCO), and ops complexity reduction. |
+| [`onboard-to-schift`](./onboard-to-schift/) | Interactive onboarding — installs SDK, creates first collection, ingests a document, runs first search. Zero to working in 5 minutes. |
 
 ## Install
 
